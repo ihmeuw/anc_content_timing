@@ -1,0 +1,2 @@
+topic,input.root,output.root,vars,vars.categ,calc.sd,cv.detect,by_sex,by_age,gbd_age_cuts,aggregate_under1,custom_age_cuts,sample_threshold,census_data,cv.manual,cond_age_cuts
+maternal,/ihme/limited_use/LIMITED_USE/LU_GBD/ubcov_extractions/pregnancy_care/anc_quality/data/mcconrad_test,/mnt/team/hs/pub/anc_quality/data/collapsed_04072025/LU,anc_iron,,FALSE,1,0,1,0,TRUE,"0,1,2,3,4,5",20,FALSE,NULL,NULL
