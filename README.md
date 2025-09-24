@@ -1,7 +1,7 @@
-# ANC Quality Modeling
+# ANC Content and Timing Modeling
 
 ## About
-This is the repo for the IHME GBD Intrapartum care and burden estimation project on Antenatal Care (ANC) Quality modeling. The variables modeled here, in part or in full, are:
+This is the repo for the IHME GBD Intrapartum care and burden estimation project on Antenatal Care (ANC) Content and timing modeling. The variables modeled here, in part or in full, are:
 
 - `anc_iron_folic`: iron-folic acid supplementation during pregnancy
 - `anc_iron`: iron supplementation during pregnancy
