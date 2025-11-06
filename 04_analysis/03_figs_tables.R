@@ -71,6 +71,14 @@ dev.off()
 df_2023$abstract1<- ifelse(df_2023$anc_times>4 & df_2023$anc_bin<0.75, 1, 0)
 table(df_2023$abstract1)
 
+#Correlation
+rho1<- cor.test(df_demean$mmr, df_demean$anc4)
+rho2<- cor.test(df_demean$mmr, df_demean$anc_mean)
+rho3<- cor.test(df_demean$nmr, df_demean$anc4)
+rho4<- cor.test(df_demean$nmr, df_demean$anc_mean)
+rho5<- cor.test(df_demean$sbr, df_demean$anc4)
+rho6<- cor.test(df_demean$sbr, df_demean$anc_mean)
+
 #Using predictors identified through Rover
 m1<- lm(nmr ~ haq + ifd + over35 + adol_asfr + anc4, data = df_demean) 
 m2<- lm(nmr ~ haq + ifd + over35 + adol_asfr + anc_mean, data = df_demean) 
